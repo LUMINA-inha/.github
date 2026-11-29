@@ -4,13 +4,22 @@
 
 <br/><br/>
 
+<a href="https://lumina-service.vercel.app/"><img src="./assets/cta.svg" alt="데모 바로 가기" width="420"/></a>
+
+<br/><br/>
+
 **어두운 밤하늘에서 홀로 빛나는 별처럼, 청년 작가들을 조명합니다.**
 
 <br/>
 
-<a href="https://lumina-service.vercel.app/"><img src="https://img.shields.io/badge/Live%20Demo-lumina--service-4a4f8f?style=for-the-badge&labelColor=0d1117&logo=vercel&logoColor=white" alt="Live Demo lumina-service"/></a>
 <img src="https://img.shields.io/badge/Period-2023.08%20~%202025.03-1b2150?style=for-the-badge&labelColor=0d1117" alt="Period 2023.08 ~ 2025.03"/>
 <img src="https://img.shields.io/badge/Art%20Korea%20Lab-%EC%98%88%EC%88%A0%EA%B2%BD%EC%98%81%EC%A7%80%EC%9B%90%EC%84%BC%ED%84%B0-8a7a4e?style=for-the-badge&labelColor=0d1117" alt="Art Korea Lab 예술경영지원센터"/>
+
+<br/><br/>
+
+<a href="https://lumina-service.vercel.app/"><img src="./assets/demo.png" alt="데모 화면 미리보기. 누르면 데모로 이동합니다" width="88%"/></a>
+
+<sub>화면을 누르면 데모로 이동합니다</sub>
 
 </div>
 
